@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Speed Calculation</title>
+    <script src="script.js" defer></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="main-container">
+        <h1>Speed Calculation</h1>
+        <div class="container">
+            <ul class="operations">
+                <li onclick="selectOperation('+')" class="operation">Addition</li>
+                <li onclick="selectOperation('-')" class="operation">Subtraction</li>
+                <li onclick="selectOperation('*')" class="operation">Multiplication</li>
+                <li onclick="selectOperation('/')" class="operation">Division</li>
+            </ul>
+
+            <div>
+                <select name="options" id="options" onchange="selectDigits(this.value)">
+                    <option value="">Select any one</option>
+                    <option value="single" >Single Digit</option>
+                    <option value="double" >Two Digits</option>
+                    <option value="triple">Three Digits</option>
+                  </select>
+            </div>
+
+            <div class="question-items">
+                <span class="question" id="no1"></span>
+                <span class="question" id="operator"></span>
+                <span class="question" id="no2"></span>
+            </div>
+
+            <div class="answer">
+                <input type="number" placeholder="Answer" id="input">
+                <!-- <button onclick="submission()" class="btn">Submit</button> -->
+            </div>
+
+            <div class="score">
+                <p>Correct: <span id="correct"></span></p>
+                <p>Wrong: <span id="wrong"></span></p>
+            </div>
+        </div>
+    </main>
+</body>
+</html>
